@@ -17,7 +17,7 @@
 pip install -r requirements.txt
 
 # 2. Запустіть програму
-python converter.py
+cd app && python main.py
 ```
 
 ## Залежності
